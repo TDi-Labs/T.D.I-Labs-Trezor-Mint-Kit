@@ -23,7 +23,7 @@ check("README MIT section", "MIT License" in rd)
 check("README trademark notice", "SatoshiLabs" in rd and "not affiliated" in rd)
 check("README AI disclosure", "AI assistance" in rd and "reviewed" in rd)
 check("README privacy", "collects nothing" in rd)
-check("README not-financial-advice", "Not financial advice" in rd.lower() or "not financial advice" in rd.lower())
+check("README not-financial-advice", "not financial advice" in rd.lower())
 
 SECRET = re.compile(r"(api[_-]?key|secret|password|mnemonic|seed\s*phrase|private[_-]?key)\s*[:=]\s*[\"\'][A-Za-z0-9_\-/+=.]{12,}", re.I)
 for rel in ("README.md", "TUTORIAL.md", "NOTICE", "build.sh", "metadata/token.json"):
