@@ -1,13 +1,15 @@
 # TREZOR MINT KIT — hardware-born Solana tokens
 
-<img src="https://raw.githubusercontent.com/agi-digital-dot/agi-digital-dot/main/logo.png" width="75" alt="logo" />
+![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
+<img src="metadata/logo.png" width="75" alt="logo" />
 
 **The first documented, mainnet-proven way to create a Solana Token-2022 token signed entirely by a Trezor.**
 First token born via this protocol: Oct 15 2026 — mint `3e2PYneVBXTyemNiSQ5VVkuYM4bYNPxLqvWkKjA5zXAM` (Solscan-verifiable).
 
 > **Claim scope (honest):** "first documented Trezor-signed creation" — NOT "first hardware-born
 > token ever" (Ledger-signed creations long predate this). Full basis + citations:
-> [tdi-true-digital/CLAIM-BASIS.md](https://github.com/agi-digital-dot/tdi-true-digital/blob/main/CLAIM-BASIS.md).
+> [tdi-true-digital/CLAIM-BASIS.md](https://github.com/TDI-true-digital-intelligence/tdi-true-digital/blob/main/CLAIM-BASIS.md).
 
 ## The entire fix, at a glance
 
@@ -53,7 +55,7 @@ Requirements: Ubuntu/Debian, `rustup`, `git`, `python3`, `strings` (binutils). T
 ## No build? Grab the CI binary
 
 Every push triggers a GitHub Actions build. Download the artifact
-**`spl-token-trezor-linux-x86_64`** from the [Actions tab](https://github.com/agi-digital-dot/trezor-mint-kit/actions) —
+**`spl-token-trezor-linux-x86_64`** from the [Actions tab](https://github.com/TDI-true-digital-intelligence/T.D.I-Labs-Trezor-Mint-Kit/actions) —
 same integrity gate, same verify step (the build fails if the Trezor symbol count is 0).
 
 ```bash
@@ -208,3 +210,38 @@ Built on the shoulders of the Solana ecosystem — we gratefully use their softw
 - **The Rust + crates.io ecosystem** — the toolchain that made the rebuild possible.
 
 This kit's own scripts (build.sh, test-runbook.sh, docs) are MIT — do what you like.
+
+
+---
+
+## License
+
+The Trezor Mint Kit (build scripts, documentation, tutorial, hosting config) is released under the
+[MIT License](LICENSE). Copyright (c) 2026 Robert Shields Jr. McDougall.
+
+Redistributed and built-upon components keep their own licenses and attribution — see [NOTICE](NOTICE):
+- `patches/remote-wallet-trezor/` — `solana-remote-wallet` 4.0.0 (Apache-2.0, Solana maintainers)
+- `trezor-client` (MIT), `spl-token-cli` / Token-2022 (Apache-2.0), Solana Agave CLI
+
+## Trademark notice
+
+"Trezor" is a trademark of SatoshiLabs. This project is an independent tool and is
+**not affiliated with, endorsed by, or sponsored by SatoshiLabs**. "Solana" is a trademark
+of the Solana Foundation; this project is not affiliated with the Solana Foundation.
+
+## AI-assistance disclosure
+
+This kit was built with AI assistance (agentic coding — Echo ULTRA / Master Control, a True Digital
+Intelligence partner). All code and instructions are reviewed and tested by the human maintainer
+before release. Issues are the maintainer's responsibility — please use the GitHub issue tracker.
+
+## Privacy
+
+The kit runs entirely on your machine. It collects nothing, phones home nowhere, and never sees
+your keys — signing happens on your Trezor hardware wallet.
+
+## Not financial advice
+
+This kit creates tokens at your direction. Token creation may have legal and tax consequences in
+your jurisdiction (including Australia). You are solely responsible for compliance. Nothing here
+is financial or legal advice.

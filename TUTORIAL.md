@@ -19,7 +19,7 @@ a **Trezor** hardware wallet. The normal version can't — it literally errors w
 
 > **Don't want to build anything?** Every push to this repo auto-builds the binary on GitHub's
 > servers — grab `spl-token-trezor-linux-x86_64` from the
-> [Actions tab](https://github.com/agi-digital-dot/trezor-mint-kit/actions) (click the latest run →
+> [Actions tab](https://github.com/TDI-true-digital-intelligence/T.D.I-Labs-Trezor-Mint-Kit/actions) (click the latest run →
 > Artifacts). Same integrity gate. Building it yourself is still the trust-maximal path —
 > and it's this guide.
 
@@ -48,7 +48,7 @@ sudo apt update && sudo apt install -y git python3 binutils libudev-dev pkg-conf
 
 ```bash
 cd ~
-git clone https://github.com/agi-digital-dot/trezor-mint-kit.git
+git clone https://github.com/TDI-true-digital-intelligence/T.D.I-Labs-Trezor-Mint-Kit.git
 cd trezor-mint-kit
 ```
 
