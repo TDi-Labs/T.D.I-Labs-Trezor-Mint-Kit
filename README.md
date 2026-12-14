@@ -245,3 +245,22 @@ your keys — signing happens on your Trezor hardware wallet.
 This kit creates tokens at your direction. Token creation may have legal and tax consequences in
 your jurisdiction (including Australia). You are solely responsible for compliance. Nothing here
 is financial or legal advice.
+
+
+---
+
+## Legal
+
+**Owner.** T.D.I Labs (tdilabs.net) is the trading name of Robert Shields McDougall, sole trader, ABN 42 828 507 628, NSW, Australia. Contact: agenticdev@tdilabs.net.
+
+**Copyright and what you may copy.** Unless a file in this repository says otherwise in writing, everything in this repository is © Robert Shields McDougall / T.D.I Labs and is protected by the *Copyright Act 1968* (Cth). You may read it, link to it, share the link, and copy the **ideas and design rules** it describes into your own projects. You may **not** copy our text, screenshots, images, logos or files wholesale, republish a repository as your own, or present our work as yours. "T.D.I Labs", "T.D.I Lab's Agentic OS", "THE GRID" and our logos are our trade marks (*Trade Marks Act 1995* (Cth)).
+
+**No warranty.** Everything here is provided "as is", for information and showcase. To the extent permitted by the Australian Consumer Law, all other warranties are excluded; nothing here excludes any right you have under the Australian Consumer Law that cannot be excluded. "ADHD friendly" is a design statement, not a medical or accessibility-compliance claim.
+
+**Affiliate links (sponsored).** Some squares on tdilabs.net are paid promotions. We are an affiliate of **Genspark** (Genspark AI / GenTeam) and **Meshy** (Meshy AI / conversational 3D creation), both via Impact.com, and of other programs we may join. If you click one of those squares and then buy from the brand, **we may earn a commission — it does not change what you pay**. Every affiliate square is marked "sponsored" / "AFFILIATE PARTNER" and its link is tagged `rel="sponsored"`. A commission never buys a positive statement. The brand, not us, sells to you; the brand's own terms, refunds and support apply.
+
+**Third-party links.** Links to GitHub, LinkedIn, Instagram, X, WhatsApp, Telegram and the affiliate brands are not endorsements. We are not responsible for those sites' content, security or privacy practices.
+
+**Your data.** An affiliate click tells Impact.com and the brand that you came from tdilabs.net (referring page, click id, IP, and a sale record if you buy). We are never told your name or email. Full details: [Privacy Policy](https://tdilabs.net/privacy).
+
+**Full terms:** [tdilabs.net/terms](https://tdilabs.net/terms) · **Privacy:** [tdilabs.net/privacy](https://tdilabs.net/privacy)
